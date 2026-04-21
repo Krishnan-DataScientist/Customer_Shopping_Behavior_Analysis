@@ -1,4 +1,4 @@
-# Data Analytics Project
+# Data Analytics with Customer Shopping Behaviour data
 
 ## Overview
 
